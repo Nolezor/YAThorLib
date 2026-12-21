@@ -33,7 +33,7 @@ Build and validate locally:
 
 Use a clean `dist/` for each release; `check_dist.py` rejects mixed releases. On GitHub, create and publish a release tagged `v0.1.0` at the commit containing the publishing workflow. This triggers the upload. Use release notes that describe the experimental status and lack of physical-device qualification.
 
-Watch the **Publish to PyPI** workflow. Once it succeeds, verify https://pypi.org/project/yathorlib/0.1.0/ and install in a fresh Python 3.13+ environment:
+Watch the **Publish to PyPI** workflow. Once it succeeds, verify https://pypi.org/project/yathorlib/0.1.0/ and install in a fresh Python 3.12+ environment:
 
 ```sh
 python -m pip install yathorlib==0.1.0
